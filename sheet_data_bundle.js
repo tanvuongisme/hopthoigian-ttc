@@ -1,7 +1,7 @@
 // Auto-generated from Google Sheet: data trang hop thoi gian
 window.LIVE_SHEET_DATA = {
-  "updated_at": "14:10:47 18/12/2026",
-  "session_label": "14:10",
+  "updated_at": "09:30:04 19/12/2026",
+  "session_label": "9:30",
   "spreadsheet_id": "1QQwYkkOkJWxR36KamV8jRSE98I8pLNRtkeXXe7MOcas",
   "spreadsheet_title": "data trang hop thoi gian",
   "total_rows": 1578,
