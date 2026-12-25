@@ -1,7 +1,7 @@
 // Auto-generated from Google Sheet: data trang hop thoi gian
 window.LIVE_SHEET_DATA = {
-  "updated_at": "09:44:48 25/12/2026",
-  "session_label": "9:30",
+  "updated_at": "15:07:05 25/12/2026",
+  "session_label": "15:07",
   "spreadsheet_id": "1QQwYkkOkJWxR36KamV8jRSE98I8pLNRtkeXXe7MOcas",
   "spreadsheet_title": "data trang hop thoi gian",
   "total_rows": 1668,
@@ -22963,7 +22963,7 @@ window.LIVE_SHEET_DATA = {
       "Số lượt like": "0",
       "Số lượt share": "0",
       "Chi nhánh": "HNI-04",
-      "Bộ phận": "#N/A",
+      "Bộ phận": "IBB",
       "Số lượt comment": "0"
     },
     {
@@ -22995,7 +22995,7 @@ window.LIVE_SHEET_DATA = {
       "Số lượt like": "0",
       "Số lượt share": "0",
       "Chi nhánh": "HNI-04",
-      "Bộ phận": "#N/A",
+      "Bộ phận": "IBB",
       "Số lượt comment": "0"
     },
     {
@@ -23795,7 +23795,7 @@ window.LIVE_SHEET_DATA = {
       "Số lượt like": "0",
       "Số lượt share": "0",
       "Chi nhánh": "DNG",
-      "Bộ phận": "#N/A",
+      "Bộ phận": "IBB",
       "Số lượt comment": "0"
     },
     {
@@ -23987,7 +23987,7 @@ window.LIVE_SHEET_DATA = {
       "Số lượt like": "0",
       "Số lượt share": "0",
       "Chi nhánh": "HNI-06",
-      "Bộ phận": "#N/A",
+      "Bộ phận": "IBB",
       "Số lượt comment": "0"
     },
     {
